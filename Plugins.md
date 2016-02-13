@@ -19,4 +19,4 @@ Assembly References
 
 `dnSpy.Contracts`, `System.ComponentModel.Composition`, and optionally `dnSpy.Shared` and `dnlib`.
 
-**DON'T** add a reference to `dnSpy.exe` or to any another plugin.
+**DON'T** add a reference to `dnSpy.exe` or to any other plugin.
