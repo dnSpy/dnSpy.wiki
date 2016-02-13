@@ -17,6 +17,6 @@ Quick How-to
 Assembly References
 -------------------
 
-`dnSpy.Contracts`, and optionally `dnSpy.Shared` and `dnlib`.
+`dnSpy.Contracts`, `System.ComponentModel.Composition`, and optionally `dnSpy.Shared` and `dnlib`.
 
 **DON'T** add a reference to `dnSpy.exe` or to any another plugin.
