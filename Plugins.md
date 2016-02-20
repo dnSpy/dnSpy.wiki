@@ -20,3 +20,24 @@ Assembly References
 `dnSpy.Contracts`, `System.ComponentModel.Composition`, and optionally `dnSpy.Shared` and `dnlib`.
 
 **DON'T** add a reference to `dnSpy.exe` or to any other plugin.
+
+Plugin Config File
+------------------
+
+dnSpy will look for a file called `<plugin-filename>.xml` (eg. `MyAssembly.Plugin.dll.xml`) and parse it if found. It can be used to prevent a plugin from loading if an older .NET Framework version is installed.
+
+Example file:
+
+```XML
+<plugin>
+	<os-version>6.1.0.0</os-version>
+	<framework-version>4.0.30319.42000</framework-version>
+	<version>2.0.0.0</version>
+</plugin>
+```
+
+Any element can be left out, which means the version is ignored.
+
+Windows versions: https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions
+
+Framework versions: http://stackoverflow.com/a/12972517 , eg. `4.0.30319.42000` if .NET Framework 4.6 or later is required.
