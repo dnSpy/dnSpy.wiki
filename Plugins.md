@@ -36,16 +36,20 @@ Example file:
 </plugin>
 ```
 
-Any element can be left out, which means the version is ignored.
-
 > &lt;os-version&gt;6.1.0.0&lt;/os-version&gt;
+
+Default value: any version
 
 Compared against `System.Environment.OSVersion.Version`. Windows versions: https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions
 
 > &lt;framework-version&gt;4.0.30319.42000&lt;/framework-version&gt;
 
+Default value: any version
+
 Compared against `System.Environment.Version`. Framework versions: http://stackoverflow.com/a/12972517 , eg. `4.0.30319.42000` if .NET Framework 4.6 or later is required.
 
 > &lt;version&gt;2.0.0.0&lt;/version&gt;
+
+Default value: any version
 
 Compared against dnSpy's `AssemblyFileVersion` attribute value.
