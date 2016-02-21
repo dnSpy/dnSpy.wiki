@@ -42,7 +42,7 @@ Examples
 PrintLine("Hello, World!")
 ```
 
-Its behavior is very similar to Visual Studio's C# Interactive tool window, which has [some](https://github.com/dotnet/roslyn/wiki/Interactive-Window) [examples](https://github.com/dotnet/roslyn/wiki/C%23-Interactive-Walkthrough) [here](https://www.youtube.com/watch?v=dQw4w9WgXcQ).
+Its behavior is very similar to Visual Studio's C# Interactive tool window, which has some exmples [here](https://github.com/dotnet/roslyn/wiki/Interactive-Window), [here](https://github.com/dotnet/roslyn/wiki/C%23-Interactive-Walkthrough) and [here](https://www.youtube.com/watch?v=dQw4w9WgXcQ).
 
 TODO: add some dnSpy examples
 
