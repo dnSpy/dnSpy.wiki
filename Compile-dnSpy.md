@@ -11,3 +11,5 @@ Compile it
 ----------
 
 Double-click `releasebuild.bat` in the root directory or use Visual Studio 2010 or later.
+
+NOTE: Some plugins, eg. the scripting plugin, might need a much newer Visual Studio version to compile.
