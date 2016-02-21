@@ -52,4 +52,4 @@ Compared against `System.Environment.Version`. Framework versions: http://stacko
 
 Default value: any version
 
-Compared against dnSpy's `AssemblyFileVersion` attribute value.
+Compared against dnSpy's `AssemblyVersion` attribute value.
