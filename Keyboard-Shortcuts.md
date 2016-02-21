@@ -58,6 +58,21 @@ Ctrl+Alt+4 | Opens Memory 4 window
 Ctrl+Alt+U | Opens modules window
 Ctrl+Alt+H | Opens threads window
 
+## Script Editor
+
+Key | Description
+--- | -----------
+Ctrl+Alt+N | Show the `C# Interactive` window
+Enter | Execute statement (if at end of line) or add a new line (if not at end of line)
+Shift+Enter | Add a new line without executing the code
+Ctrl+Enter | Execute the current input
+Alt+Up Arrow | Show previous command
+Alt+Down Arrow | Show next command
+Ctrl+Alt+Up Arrow | Show previous command matching the current input text
+Ctrl+Alt+Down Arrow | Show next command matching the current input text
+Esc | Clear current input
+Ctrl+A | Select input text. Press again to select all text.
+
 ## Misc
 
 Key | Description
