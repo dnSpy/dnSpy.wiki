@@ -72,6 +72,7 @@ Ctrl+Alt+Up Arrow | Show previous command matching the current input text
 Ctrl+Alt+Down Arrow | Show next command matching the current input text
 Esc | Clear current input
 Ctrl+A | Select input text. Press again to select all text.
+Ctrl+L | Clear screen
 
 ## Misc
 
