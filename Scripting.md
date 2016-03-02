@@ -6,7 +6,6 @@ Currently only C# is supported. VB will be supported as soon as Roslyn brings ba
 
 Current limitations:
 
-- `Enter` at end of line always executes code: Solution: Press `Shift+Enter`
 - No syntax highlighting
 - No IntelliSense
 - No interfaces exist to access the debugger, assembly editor etc
