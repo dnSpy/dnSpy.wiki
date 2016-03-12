@@ -25,7 +25,7 @@ Scripting Interfaces
 
 Your script can access any public classes that the plugins can use but some easier to use interfaces can be found in the [Scripting](https://github.com/0xd4d/dnSpy/tree/master/dnSpy.Contracts/Scripting) namespace.
 
-It's a WIP.
+**WIP**
 
 To get a type, use the global `Resolve<T>()` method, where `T` is the interface you need.
 
