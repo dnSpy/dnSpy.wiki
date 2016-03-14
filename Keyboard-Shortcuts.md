@@ -97,7 +97,9 @@ Ctrl+ScrWheel | Zoom in / out using mouse scroll wheel
 Ctrl+Alt+W | Enable/disable word wrap
 Ctrl+G | Go to line
 Tab | Move to the next reference in the text editor
+Ctrl+Shift+Down | Move to the next reference in the text editor
 Shift+Tab | Move to the previous reference in the text editor
+Ctrl+Shift+Up | Move to the previous reference in the text editor
 Alt+Down | Moves to the next definition in the text editor
 Alt+Up | Moves to the previous definition in the text editor
 F12 | Follows the reference in the text editor
