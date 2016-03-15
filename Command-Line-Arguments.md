@@ -10,6 +10,9 @@ dnSpy.exe [files and options] [-- files]
 Arguments
 ---------
 
+`--settings-file <filename>`
+> Override name of settings file (dnSpy.xml)
+
 `--multiple`
 > Allow multiple dnSpy instances
 
