@@ -4,12 +4,6 @@ Currently only C# is supported. VB will be supported as soon as Roslyn brings ba
 
 `Ctrl+Alt+N` opens the `C# Interactive` tool window (or `View` -> `C# Interactive`).
 
-Current limitations:
-
-- No syntax highlighting
-- No IntelliSense
-- No interfaces exist to access the debugger, assembly editor etc
-
 Global Type
 -----------
 
