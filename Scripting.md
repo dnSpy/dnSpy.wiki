@@ -1,4 +1,4 @@
-The scripting plugin uses [Roslyn](https://github.com/dotnet/roslyn) and requires .NET Framework 4.6.
+The scripting plugin uses [Roslyn](https://github.com/dotnet/roslyn).
 
 Currently only C# is supported. VB will be supported as soon as Roslyn brings back VB scripting.
 
