@@ -14,6 +14,11 @@ Quick How-to
 5. Compile and copy your plugin to the dnSpy bin directory
 6. Read the [example plugins](https://github.com/0xd4d/dnSpy/tree/master/Examples) and their `README.md` files
 
+Plugin Folders
+--------------
+
+Plugins are searched for in `<bindir>/`, `<bindir>/Plugins/` and `<bindir>/Plugins/<AnyName>`
+
 Assembly References
 -------------------
 
