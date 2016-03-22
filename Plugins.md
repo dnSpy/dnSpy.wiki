@@ -17,7 +17,7 @@ Quick How-to
 Plugin Folders
 --------------
 
-Plugins are searched for in `<bindir>/`, `<bindir>/Plugins/` and `<bindir>/Plugins/<AnyName>`
+Plugins are searched for in `<bindir>/`, `<bindir>/Plugins/` and `<bindir>/Plugins/<AnyName>/`
 
 Assembly References
 -------------------
