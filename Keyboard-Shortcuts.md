@@ -109,3 +109,4 @@ Ctrl+Enter | Follows the reference in the text editor (new tab)
 Esc | Clears all marked references in the text editor
 Shift+Alt+Enter | Enter/exit full screen mode
 Ctrl+K | Search assemblies
+Ctrl+Shift+W | Collapse unused tree view nodes
