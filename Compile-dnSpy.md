@@ -7,9 +7,14 @@ cd dnSpy
 git submodule update --init --recursive
 ```
 
+Don't forget to run the `submodule` command again after pulling in the latest updates:
+
+```sh
+git pull
+git submodule update --init --recursive
+```
+
 Compile it
 ----------
 
-Double-click `releasebuild.bat` in the root directory or use Visual Studio 2012 or later.
-
-NOTE: Some plugins, eg. the scripting plugin, might need a much newer Visual Studio version to compile.
+Use VS2015 or later.
