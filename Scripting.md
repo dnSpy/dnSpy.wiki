@@ -47,6 +47,8 @@ d.CreateLoadModuleBreakpoint((bp, ctx) => {
 d.Start(System.Reflection.Assembly.GetEntryAssembly().Location, "--multiple");
 ```
 
+See [Debugger](https://github.com/0xd4d/dnSpy/wiki/Scripting-%28Debugger%29).
+
 TODO: add some dnSpy examples
 
 Debugging Your Script
