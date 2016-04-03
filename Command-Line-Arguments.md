@@ -50,7 +50,7 @@ Arguments
 > Switches to full screen or back to normal window size
 
 `--show-tool-window <info>`
-> Shows / moves one or more tool windows. `info` is a comma-separated list of tool window guids with an optional tool window location after an exclamation point, eg. `5495EE9F-1EF2-45F3-A320-22A89BFDF731,30AD8A10-5C72-47FF-A30D-9E2FBE2852B4!bottom`. This shows the `Assembly Explorer` window and shows the `Memory 1` window or moves it to the bottom of the dnSpy window. The options can be `l`, `left`, `r`, `right`, `t`, `top`, `b`, `bottom`, `d`, `default`.
+> Shows / moves one or more tool windows. `info` is a comma-separated list of tool window guids with an optional tool window location after an exclamation point, eg. `5495EE9F-1EF2-45F3-A320-22A89BFDF731,30AD8A10-5C72-47FF-A30D-9E2FBE2852B4!bottom`. This shows the `Assembly Explorer` window and shows the `Memory 1` window or moves it to the bottom of the dnSpy window. The options can be `l`, `left`, `r`, `right`, `t`, `top`, `b`, `bottom`, `d`, `default`, `dh`, `default-horiz`, `default-horizontal`, `dv`, `default-vert`, `default-vertical`.
 
 Window | GUID
 ------ | ----
