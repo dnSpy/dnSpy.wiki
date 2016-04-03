@@ -41,8 +41,8 @@ Its behavior is very similar to Visual Studio's C# Interactive tool window, whic
 using dnSpy.Contracts.Scripting.Debugger;
 var d = Resolve<IDebugger>();
 d.CreateLoadModuleBreakpoint((bp, ctx) => {
-	PrintLine($"Loaded module: {ctx.Module);
-	}"return false;
+    PrintLine($"Loaded module: {ctx.Module}");
+    return false;
 });
 d.Start(System.Reflection.Assembly.GetEntryAssembly().Location, "--multiple");
 ```
