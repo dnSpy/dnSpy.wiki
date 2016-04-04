@@ -1,6 +1,3 @@
-Get the source code
--------------------
-
 ```sh
 git clone https://github.com/0xd4d/dnSpy.git
 cd dnSpy
@@ -14,7 +11,4 @@ git pull
 git submodule update --init --recursive
 ```
 
-Compile it
-----------
-
-Use VS2015 or later.
+Use VS2015 or later to compile it.
