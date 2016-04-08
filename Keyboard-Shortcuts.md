@@ -51,10 +51,10 @@ Alt+7 | Opens call stack window
 Ctrl+Alt+E | Opens exception settings window
 Alt+4 | Opens locals window
 Alt+6 | Opens Memory 1 window
-Ctrl+Alt+1 | Opens Memory 1 window
-Ctrl+Alt+2 | Opens Memory 2 window
-Ctrl+Alt+3 | Opens Memory 3 window
-Ctrl+Alt+4 | Opens Memory 4 window
+Ctrl+Shift+1 | Opens Memory 1 window
+Ctrl+Shift+2 | Opens Memory 2 window
+Ctrl+Shift+3 | Opens Memory 3 window
+Ctrl+Shift+4 | Opens Memory 4 window
 Ctrl+Alt+U | Opens modules window
 Ctrl+Alt+H | Opens threads window
 
