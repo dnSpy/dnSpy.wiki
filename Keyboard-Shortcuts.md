@@ -18,7 +18,8 @@ Ctrl+B | Copies the IL bytes of the selected instructions (IL code view)
 Ctrl+X | Opens the hex editor and also selects the data/instruction bytes
 Shift+Alt+R | Goes to selected reference's MD table row
 Ctrl+Shift+D | Goes to a MD table row
-Ctrl+E | Edits a method body and selects the current statement's instructions
+Ctrl+E | Edits the current method in C# or Visual Basic
+Ctrl+Shift+E | Edits a method body and selects the current statement's instructions
 Ctrl+Shift+S | Saves all modified files
 Ctrl+Z | Undo
 Ctrl+Y | Redo
@@ -49,6 +50,7 @@ Alt+F9 | Opens breakpoints window
 Ctrl+Alt+C | Opens call stack window
 Alt+7 | Opens call stack window
 Ctrl+Alt+E | Opens exception settings window
+Alt+2 | Opens the output window
 Alt+4 | Opens locals window
 Alt+6 | Opens Memory 1 window
 Ctrl+Shift+1 | Opens Memory 1 window
@@ -73,6 +75,7 @@ Ctrl+Alt+Down Arrow | Show next command matching the current input text
 Esc | Clear current input
 Ctrl+A | Select input text. Press again to select all text.
 Ctrl+L | Clear screen
+Ctrl+Shift+C | Copy Code (script output is ignored)
 
 ## Misc
 
@@ -86,7 +89,6 @@ Esc | Focuses text editor (if a tool window has focus)
 Shift+Esc | Closes the active tool window
 Ctrl+D | Go to MD token
 Ctrl+T | Opens a new tab
-Ctrl+W | Closes the active tab
 Ctrl+F4 | Closes the active tab
 Ctrl+Tab | Selects the next tab
 Ctrl+Shift+Tab | Selects the previous tab
@@ -94,7 +96,7 @@ Ctrl++ | Zoom in
 Ctrl+- | Zoom out
 Ctrl+0 | Reset zoom
 Ctrl+ScrWheel | Zoom in / out using mouse scroll wheel
-Ctrl+Alt+W | Enable/disable word wrap
+Ctrl+E, Ctrl+W | Toggle word wrap
 Ctrl+G | Go to line
 Tab | Move to the next reference in the text editor
 Ctrl+Shift+Down | Move to the next reference in the text editor
