@@ -1,4 +1,4 @@
-The scripting plugin uses [Roslyn](https://github.com/dotnet/roslyn).
+The scripting extension uses [Roslyn](https://github.com/dotnet/roslyn).
 
 Currently only C# is supported. VB will be supported as soon as Roslyn brings back VB scripting.
 
@@ -17,7 +17,7 @@ The script executes in a random worker thread. All methods and properties in the
 Scripting Interfaces
 --------------------
 
-Your script can access any public classes that the plugins can use but some easier to use interfaces can be found in the [Scripting](https://github.com/0xd4d/dnSpy/tree/master/dnSpy.Contracts/Scripting) namespace.
+Your script can access any public classes that the extensions can use but some easier to use interfaces can be found in the [Scripting](https://github.com/0xd4d/dnSpy/tree/master/dnSpy.Contracts/Scripting) namespace.
 
 **WIP**
 
