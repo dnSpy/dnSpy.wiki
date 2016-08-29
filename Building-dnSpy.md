@@ -23,7 +23,7 @@ Only `dnSpy.Console` and the decompiler can be built on Linux / Mac.
 
 ```sh
 xbuild /p:Configuration=Release dnSpy/dnSpy.Console/dnSpy.Console.csproj
-xbuild /p:Configuration=Release Extensions/ILSpy.Decompiler/dnSpy.Languages.ILSpy.Core/dnSpy.Languages.ILSpy.Core.csproj
+xbuild /p:Configuration=Release Extensions/ILSpy.Decompiler/dnSpy.Decompiler.ILSpy.Core/dnSpy.Decompiler.ILSpy.Core.csproj
 ```
 
 The binaries are in `./dnSpy/dnSpy/bin/Release`
