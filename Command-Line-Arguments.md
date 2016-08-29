@@ -66,10 +66,11 @@ Memory 2 | 30AD8A10-5C72-47FF-A30D-9E2FBE2852B5
 Memory 3 | 30AD8A10-5C72-47FF-A30D-9E2FBE2852B6
 Memory 4 | 30AD8A10-5C72-47FF-A30D-9E2FBE2852B7
 Modules | 8C95EB2E-25F4-4D2F-A00D-A303754990DF
-Search | 91802684-9D1F-4491-90FD-AFE1DE7C4D46
+Output | 90A45E97-727E-4F31-8692-06E19218D99A
+Search | 8E359BE0-C8CD-4CA7-B228-8C836219AF85
 Threads | 3C01719C-B6B5-4261-9CD4-3EDCE1032E5C
 
 `--hide-tool-window <info>`
 > Hides tool window(s), see `--show-tool-window` for more information.
 
-Plugins can also check command line arguments if they export a `dnSpy.Contracts.App.IAppCommandLineArgsHandler` instance. Colons separate arguments from values, eg. `--some-option` or `--another-one:some-data`.
+Extensions can also check command line arguments if they export a `dnSpy.Contracts.App.IAppCommandLineArgsHandler` instance. Colons separate arguments from values, eg. `--some-option` or `--another-one:some-data`.
