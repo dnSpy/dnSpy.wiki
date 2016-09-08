@@ -7,7 +7,7 @@ Currently only C# is supported. VB will be supported as soon as Roslyn brings ba
 Global Type
 -----------
 
-[IScriptGlobals](https://github.com/0xd4d/dnSpy/blob/master/dnSpy.Contracts/Scripting/Roslyn/IScriptGlobals.cs). You can use all public methods and properties, eg. `Print()`.
+[IScriptGlobals](https://github.com/0xd4d/dnSpy/blob/master/dnSpy/dnSpy.Contracts.DnSpy/Scripting/Roslyn/IScriptGlobals.cs). You can use all public methods and properties, eg. `Print()`.
 
 Thread Safety
 -------------
@@ -17,7 +17,7 @@ The script executes in a random worker thread. All methods and properties in the
 Scripting Interfaces
 --------------------
 
-Your script can access any public classes that the extensions can use but some easier to use interfaces can be found in the [Scripting](https://github.com/0xd4d/dnSpy/tree/master/dnSpy.Contracts/Scripting) namespace.
+Your script can access any public classes that the extensions can use but some easier to use interfaces can be found in the [Scripting](https://github.com/0xd4d/dnSpy/tree/master/dnSpy/dnSpy.Contracts.DnSpy/Scripting) namespace.
 
 **WIP**
 
