@@ -26,6 +26,13 @@ Assembly References
 
 **DON'T** add a reference to `dnSpy.exe` or to any other extension.
 
+Images
+------
+
+An extension can use any image already included with dnSpy by referencing `dnSpy.Contracts.Images.DsImages` or for menu items, `dnSpy.Contracts.Images.DsImagesAttribute`.
+
+You can also add your own images. Create an `Images` folder and add your `.png` and `.xaml` files to it and make sure they're added as `Resource` (check properties -> `Build Action`). `png` files are assumed to be 16x16 images unless you add the size to the filename, eg. `MyImage.32.32.png` is a 32x32 `png` image. If you want to override the default behavior, implement `dnSpy.Contracts.Images.IImageSourceInfoProvider` and MEF export an instance.
+
 Extension Config File
 ---------------------
 
