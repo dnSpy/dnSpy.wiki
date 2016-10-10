@@ -115,6 +115,6 @@ e1f8e0a8-5f5a-42e4-b845-4e3885e09d69 | Output Window / Advanced
 f8b8da74-9318-4bee-b50a-1139147d3c82 | Assembly Explorer
 4bead407-839f-489b-a874-2b3325776366 | Hex Editor
 a36f0a79-e8d0-44c5-8f22-a50b28f6117e | Background Image
-df5d8216-35d9-4e25-8bdf-817d4ca90c17 | Baml Decompiler
+df5d8216-35d9-4e25-8bdf-817d4ca90c17 | BAML Decompiler
 
 Extensions can also check command line arguments if they export a `dnSpy.Contracts.App.IAppCommandLineArgsHandler` instance. Colons separate arguments from values, eg. `--some-option` or `--another-one:some-data`.
