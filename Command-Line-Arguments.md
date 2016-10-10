@@ -73,4 +73,48 @@ Threads | 3C01719C-B6B5-4261-9CD4-3EDCE1032E5C
 `--hide-tool-window <info>`
 > Hides tool window(s), see `--show-tool-window` for more information.
 
+`--settings` / `--settings:guid`
+> Shows the options dialog box. `guid` is optional and can be one of the following values:
+
+GUID | Name
+---- | ----
+66b8e553-3961-4b0d-8948-f399fa78a809 | Environment
+776184ed-10f6-466c-8b66-716936c29a5a | Environment / General
+915f7258-1441-4f80-9db2-6df6948c2e09 | Environment / Font
+e380fc93-bacb-4125-8af1-adfaea4d1307 | Decompiler
+8929ce8e-7e2c-4701-a8ba-42f70363872c | Decompiler / C# / Visual Basic (ILSpy)
+0f8fbd3f-01da-4af0-9316-b7b5c8901a74 | Decompiler / IL (ILSpy)
+8d2bc2fb-5ca4-4907-84c7-f4f705327ac8 | Debugger
+defbc59f-8fb1-4dc1-8067-b006be07b6da | Text Viewer
+f00e1fac-5e93-4ad4-b25e-54e2b94868b8 | Text Viewer / General
+b9ba3033-d082-472f-a65d-3525554b2759 | Text Viewer / Scroll Bars
+d8b1c942-4094-4132-878f-5ffae59ff9fd | Text Viewer / Tabs
+6f00676c-2ab2-434e-9a44-d1d329d5ca4b | Text Viewer / Advanced
+e1ba254b-c5ea-4305-801a-9336bdfa33fb | Code Editor
+a5170115-ec2c-495e-bbac-0a67e311caf6 | Code Editor / C#
+a5170115-ec2c-495e-bbac-0a67e311caf7 | Code Editor / C# / General
+a5170115-ec2c-495e-bbac-0a67e311caf8 | Code Editor / C# / Scroll Bars
+a5170115-ec2c-495e-bbac-0a67e311caf9 | Code Editor / C# / Tabs
+a5170115-ec2c-495e-bbac-0a67e311cafa | Code Editor / C# / Advanced
+a863ffda-2ad2-4db4-b5d4-b2363f3d450f | Code Editor / Visual Basic
+a863ffda-2ad2-4db4-b5d4-b2363f3d4510 | Code Editor / Visual Basic / General
+a863ffda-2ad2-4db4-b5d4-b2363f3d4511 | Code Editor / Visual Basic / Scroll Bars
+a863ffda-2ad2-4db4-b5d4-b2363f3d4512 | Code Editor / Visual Basic / Tabs
+a863ffda-2ad2-4db4-b5d4-b2363f3d4513 | Code Editor / Visual Basic / Advanced
+6af674bc-0ab4-4a0c-9f41-6f83ed992dab | REPL
+4a391b5a-8a9f-485e-9e48-76feead0176b | REPL / C#
+4a391b5a-8a9f-485e-9e48-76feead0176c | REPL / C# / General
+4a391b5a-8a9f-485e-9e48-76feead0176d | REPL / C# / Scroll Bars
+4a391b5a-8a9f-485e-9e48-76feead0176e | REPL / C# / Tabs
+4a391b5a-8a9f-485e-9e48-76feead0176f | REPL / C# / Advanced
+26fad694-0964-476c-aa73-7ee94fbaffa3 | Output Window
+fb352b1b-a310-480e-b0d6-c3f78caa2b32 | Output Window / General
+3b1b04b9-e284-4a3b-8946-f8cada302c08 | Output Window / Scroll Bars
+2f191061-e9e0-48db-8673-e9500e6a811a | Output Window / Tabs
+e1f8e0a8-5f5a-42e4-b845-4e3885e09d69 | Output Window / Advanced
+f8b8da74-9318-4bee-b50a-1139147d3c82 | Assembly Explorer
+4bead407-839f-489b-a874-2b3325776366 | Hex Editor
+a36f0a79-e8d0-44c5-8f22-a50b28f6117e | Background Image
+df5d8216-35d9-4e25-8bdf-817d4ca90c17 | Baml Decompiler
+
 Extensions can also check command line arguments if they export a `dnSpy.Contracts.App.IAppCommandLineArgsHandler` instance. Colons separate arguments from values, eg. `--some-option` or `--another-one:some-data`.
