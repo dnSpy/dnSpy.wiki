@@ -1,4 +1,6 @@
-## [GoToDnSpy](https://github.com/verysimplenick/GoToDnSpy)
+# 3rd party Visual Studio extensions
+
+## [GoToDnSpy](https://github.com/verysimplenick/GoToDnSpy) by @verysimplenick
 
 This extension for Visual Studio 2017 can open symbol under caret (from referenced assemblies) in dnSpy and select it.
 
