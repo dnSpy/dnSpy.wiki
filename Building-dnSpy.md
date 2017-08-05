@@ -1,16 +1,7 @@
 # Download the Source Code
 
 ```sh
-git clone https://github.com/0xd4d/dnSpy.git
-cd dnSpy
-git submodule update --init --recursive
-```
-
-Don't forget to run the `submodule` command again after pulling in the latest updates:
-
-```sh
-git pull
-git submodule update --init --recursive
+git clone --recursive https://github.com/0xd4d/dnSpy.git
 ```
 
 # Windows
