@@ -6,4 +6,4 @@ git clone --recursive https://github.com/0xd4d/dnSpy.git
 
 # Windows
 
-Use the latest version and update of Visual Studio to compile the source code. If it fails to compile you didn't download all sub modules (see above) or you're using an old Visual Studio version.
+Use the latest version and update of Visual Studio to compile the source code. If it fails to compile you didn't download all sub modules (see above) or you're using an old Visual Studio version. Also see [this issue](https://github.com/0xd4d/dnSpy/issues/451).
