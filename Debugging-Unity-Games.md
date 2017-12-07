@@ -1,1 +1,70 @@
-TODO
+# Debugging Unity Games
+
+dnSpy can debug Unity debug builds and release builds. Release builds require a modified `mono.dll` file.
+
+It's also possible to turn a release build into a debug build.
+
+## Turning a release build into a debug build
+
+This is recommended since it will be using the original files that the game was built to use.
+
+Have a look at the exe's properties in Explorer. You should see the Unity version number.
+
+Go to [Unity download archive](https://unity3d.com/get-unity/download/archive) and download and install the correct version of Unity Editor. You'll find the windows players in `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations`.
+
+Most likely you'll want the files in `win32_development_mono` since it's probably a 32-bit game.
+
+Make a backup copy of your game, then copy all of the debug build files to the game's directory, overwriting everything. Directory `MonoBleedingEdge` should be used instead of `Mono` if it's using the .NET 4.0 files, but since it's still considered 'experimental', it's not likely to be the case.
+
+Remove the game exe and replace it with the debug build exe and rename it to the original game exe name. Also copy `UnityPlayer.dll` if it's present.
+
+To enable script (.NET) debugging, you have to create a file in the `<game-name>_Data` directory.
+
+If it's `Unity 4.x - 5.x` or `Unity 2017.1`:
+
+`<game-name>_Data\PlayerConnectionConfigFile`
+
+Example:
+
+```
+listen 3060108046 1 1
+```
+
+Or if it's `Unity 2017.2` or later
+
+`<game-name>_Data\boot.config`
+
+Example:
+```
+player-connection-mode=Listen
+player-connection-guid=3060108046
+player-connection-debug=1
+player-connection-wait-timeout=-1
+player-connection-ip=123.45.67.89
+```
+
+It seems like only `player-connection-debug=1` is needed, the other lines can be removed.
+
+## Debugging debug builds
+
+- Build a development build with script debugging enabled, or turn a release build into a debug build, see above
+- Run the game or press play in the Unity Editor
+- Start dnSpy and go to `Debug` -> `Attach to Process (Unity)`
+
+If you don't see the game in the dialog box, it's possible that the whole process is paused when it doesn't have keyboard focus. In that case, press Refresh in dnSpy and then quickly switch back to the game, and then back to dnSpy. If you still can't see it, wait until its intro is over and try again.
+
+## Debugging release builds
+
+If possible, you should turn the release build into a debug build. See above.
+
+If it's not possible because you can't find the debug build files, you have to use a patched `mono.dll` file.
+
+Copy dnSpy's patched `mono.dll` file to the game, overwriting its `mono.dll` file (should be in `<game-name>_Data\Mono`).
+
+Start the game. If it crashes, figure out why it crashes, and compile your own `mono.dll`. :)
+
+Now go to `Debug` -> `Start Debugging` and select `Unity` debug engine. The rest is self-explanatory.
+
+You can also choose `Unity (Connect)` if the game has already started. dnSpy's `mono.dll` will look for an environment variable called `DNSPY_UNITY_DBG` and its value should be something like `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,defer=y` or `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,defer=y,no-hide-debugger` to enable detection of the debugger.
+
+If the environment variable is missing, it will listen on port 55555.
