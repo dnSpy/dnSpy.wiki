@@ -14,7 +14,10 @@ Go to [Unity download archive](https://unity3d.com/get-unity/download/archive) a
 
 Most likely you'll want the files in `win32_development_mono` since it's probably a 32-bit game.
 
-Make a backup copy of your game, then copy all of the debug build files to the game's directory, overwriting everything. Directory `MonoBleedingEdge` should be used instead of `Mono` if it's using the .NET 4.0 files, but since it's still considered 'experimental', it's not likely to be the case.
+Make a backup copy of your game. Copy the debug build `Data` directory to your games `<name>_Data` directory, overwriting everything in it. Directory `MonoBleedingEdge` should be used instead of `Mono` if it's using the .NET 4.0 files, but since it's still considered 'experimental', it's not likely to be the case.
+
+- Older Unity versions: copy `player_win.exe` and rename it to `<game-name>.exe`.
+- Newer Unity versions: Copy `WindowsPlayer.exe` + `UnityPlayer.dll`, and rename `WindowsPlayer.exe` to `<game-name>.exe`.
 
 Remove the game exe and replace it with the debug build exe and rename it to the original game exe name. Also copy `UnityPlayer.dll` if it's present.
 
