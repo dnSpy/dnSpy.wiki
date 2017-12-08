@@ -4,9 +4,35 @@ dnSpy can debug Unity debug builds and release builds. Release builds require a 
 
 It's also possible to turn a release build into a debug build.
 
-## Turning a release build into a debug build
+## Debugging debug builds
 
-This is recommended since it will be using the original files that the game was built to use.
+- Build a development build with script debugging enabled, or turn a release build into a debug build, see below
+- Run the game or press play in the Unity Editor
+- Start dnSpy and go to `Debug` -> `Attach to Process (Unity)`
+
+If you don't see the game in the dialog box, it's possible that the whole process is paused when it doesn't have keyboard focus. In that case, press Refresh in dnSpy and then quickly switch back to the game, and then back to dnSpy. If you still can't see it, wait until its intro is over and try again.
+
+## Debugging release builds
+
+Make a backup copy of your game.
+
+You need a patched `mono.dll` file. You can find 32-bit and 64-bit builds of Unity 4.x, 5.x, and 2017.x on the [releases page](https://github.com/0xd4d/dnSpy/releases).
+
+You need to know the Unity version that was used to build the game. To get the Unity version number, check the file properties of the `<game>.exe` or `UnityPlayer.dll`.
+
+You also need to know if it's a 32-bit or a 64-bit game. It's most likely a 32-bit game. If it's a 32-bit game, use the `win32` directory, else if it's a 64-bit game, use the `win64` directory. 
+
+Copy dnSpy's patched `mono.dll` file to the game, overwriting its `mono.dll` file (should be in `<game-name>_Data\Mono` or `<game-name>_Data\Mono\EmbedRuntime`).
+
+Start the game. If it crashes, figure out why it crashes, and compile your own `mono.dll`. :) Most likely you didn't use the correct version or 32-bit/64-bit file. Try another one.
+
+Now go to `Debug` -> `Start Debugging` and select `Unity` debug engine. The rest is self-explanatory.
+
+You can also choose `Unity (Connect)` if the game has already started. dnSpy's `mono.dll` will look for an environment variable called `DNSPY_UNITY_DBG` and its value should be something like `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,defer=y` or `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,defer=y,no-hide-debugger` to enable detection of the debugger.
+
+If the environment variable is missing, it will listen on port 55555.
+
+## Turning a release build into a debug build
 
 Have a look at the exe's properties in Explorer. You should see the Unity version number.
 
@@ -45,27 +71,3 @@ player-connection-ip=123.45.67.89
 ```
 
 It seems like only `player-connection-debug=1` is needed, the other lines can be removed.
-
-## Debugging debug builds
-
-- Build a development build with script debugging enabled, or turn a release build into a debug build, see above
-- Run the game or press play in the Unity Editor
-- Start dnSpy and go to `Debug` -> `Attach to Process (Unity)`
-
-If you don't see the game in the dialog box, it's possible that the whole process is paused when it doesn't have keyboard focus. In that case, press Refresh in dnSpy and then quickly switch back to the game, and then back to dnSpy. If you still can't see it, wait until its intro is over and try again.
-
-## Debugging release builds
-
-If possible, you should turn the release build into a debug build. See above.
-
-If it's not possible because you can't find the debug build files, you have to use a patched `mono.dll` file.
-
-Copy dnSpy's patched `mono.dll` file to the game, overwriting its `mono.dll` file (should be in `<game-name>_Data\Mono`).
-
-Start the game. If it crashes, figure out why it crashes, and compile your own `mono.dll`. :)
-
-Now go to `Debug` -> `Start Debugging` and select `Unity` debug engine. The rest is self-explanatory.
-
-You can also choose `Unity (Connect)` if the game has already started. dnSpy's `mono.dll` will look for an environment variable called `DNSPY_UNITY_DBG` and its value should be something like `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,defer=y` or `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,defer=y,no-hide-debugger` to enable detection of the debugger.
-
-If the environment variable is missing, it will listen on port 55555.
