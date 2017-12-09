@@ -34,6 +34,8 @@ If you want to compile `mono.dll` yourself, see https://github.com/0xd4d/dnSpy-U
 
 If you don't see the game in the dialog box, it's possible that the whole process is paused when it doesn't have keyboard focus. In that case, press Refresh in dnSpy and then quickly switch back to the game, and then back to dnSpy. If you still can't see it, wait until its intro is over and try again.
 
+If you still don't see the game, then it's probably not a Unity game or a debug build.
+
 ## Turning a release build into a debug build
 
 Have a look at the exe's properties in Explorer. You should see the Unity version number.
