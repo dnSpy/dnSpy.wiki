@@ -4,14 +4,6 @@ dnSpy can debug Unity debug builds and release builds. Release builds require a 
 
 It's also possible to turn a release build into a debug build.
 
-## Debugging debug builds
-
-- Build a development build with script debugging enabled, or turn a release build into a debug build, see below
-- Run the game or press play in the Unity Editor
-- Start dnSpy and go to `Debug` -> `Attach to Process (Unity)`
-
-If you don't see the game in the dialog box, it's possible that the whole process is paused when it doesn't have keyboard focus. In that case, press Refresh in dnSpy and then quickly switch back to the game, and then back to dnSpy. If you still can't see it, wait until its intro is over and try again.
-
 ## Debugging release builds
 
 Make a backup copy of your game.
@@ -33,6 +25,14 @@ You can also choose `Unity (Connect)` if the game has already started. dnSpy's `
 If the environment variable is missing, it will listen on port 55555.
 
 If you want to compile `mono.dll` yourself, see https://github.com/0xd4d/dnSpy-Unity-mono
+
+## Debugging debug builds
+
+- Build a development build with script debugging enabled, or turn a release build into a debug build, see below
+- Run the game or press play in the Unity Editor
+- Start dnSpy and go to `Debug` -> `Attach to Process (Unity)`
+
+If you don't see the game in the dialog box, it's possible that the whole process is paused when it doesn't have keyboard focus. In that case, press Refresh in dnSpy and then quickly switch back to the game, and then back to dnSpy. If you still can't see it, wait until its intro is over and try again.
 
 ## Turning a release build into a debug build
 
