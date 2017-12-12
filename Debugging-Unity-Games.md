@@ -16,7 +16,7 @@ You also need to know if it's a 32-bit or a 64-bit game. It's most likely a 32-b
 
 Copy dnSpy's patched `mono.dll` file to the game, overwriting its `mono.dll` file (should be in `<game-name>_Data\Mono` or `<game-name>_Data\Mono\EmbedRuntime`).
 
-Now go to `Debug` -> `Start Debugging` and select `Unity` debug engine. The rest is self-explanatory. If it crashes, figure out why it crashes, and compile your own `mono.dll`. :) Most likely you didn't use the correct version or 32-bit/64-bit file. Try another one.
+Now go to `Debug` -> `Start Debugging` and select `Unity` debug engine. The rest is self-explanatory. If the game crashes, figure out why it crashes, and compile your own `mono.dll`. :) Most likely you didn't use the correct version or 32-bit/64-bit file. Try another one.
 
 You can also choose `Unity (Connect)` if the game has already started. dnSpy's `mono.dll` will look for an environment variable called `DNSPY_UNITY_DBG` and its value should be something like `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,defer=y` or `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,defer=y,no-hide-debugger` to enable detection of the debugger.
 
