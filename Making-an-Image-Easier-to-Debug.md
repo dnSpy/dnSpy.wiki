@@ -1,6 +1,4 @@
 
-# Making an Image Easier to Debug
-
 When attaching to a random .NET process, it's most likely already optimized. This will make the debugging experience much worse because the debugger can't read all locals or evaluate expressions or call methods. If possible, you should always let the dnSpy debugger start the process.
 
 If you must attach to the process, Microsoft recommends [creating an INI file](https://docs.microsoft.com/dotnet/framework/debug-trace-profile/making-an-image-easier-to-debug).
