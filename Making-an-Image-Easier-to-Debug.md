@@ -19,7 +19,7 @@ and if it's a debug build, you should see something like this:
 [assembly: Debuggable(DebuggableAttribute.DebuggingModes.Default | DebuggableAttribute.DebuggingModes.DisableOptimizations | DebuggableAttribute.DebuggingModes.IgnoreSymbolStoreSequencePoints | DebuggableAttribute.DebuggingModes.EnableEditAndContinue)]
 ```
 
-Terminate the application that has loaded the DLL. Right click -> `Edit Assembly Attributes (C#)` and change the attributes so it looks like a debug build. Save the module. Then start the process and attach to it. You need to do this to every assembly you want to debug without a problem.
+Terminate the application that has loaded the DLL. Right click -> `Edit Assembly Attributes (C#)` and change the attributes so it looks like a debug build. Save the module. Reload all assemblies (`File` -> `Reload All Assemblies`) to make sure dnSpy uses the new image you saved (metadata tokens could be different). Then start the process and attach to it. You need to do this to every assembly you want to debug without a problem.
 
 NOTE: Make sure you edit the correct assembly. Some programs copy the assembly to a temporary location and load it and don't use the original location. To get the correct path, attach to the process with dnSpy and check the Modules window. You should see the DLLs full path.
 
