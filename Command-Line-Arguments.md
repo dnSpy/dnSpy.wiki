@@ -22,6 +22,12 @@ Arguments
 `-l <language>` / `--language <language>`
 > Selects a language. Either human readable, eg. `C#` or a GUID, eg. `F5A318D4-4B2A-48D2-AE33-F4D2B1EFF4B0`
 
+`-p <pid>` / `--pid <pid>`
+> Attach to a process
+
+`-pn <name>` / `--process-name <name>`
+> Attach to a process. `<name>` supports wildcards.
+
 `--culture <code>`
 > Selects display language, eg. `--culture de`
 
