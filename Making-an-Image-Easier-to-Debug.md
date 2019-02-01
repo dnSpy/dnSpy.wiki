@@ -19,7 +19,7 @@ and if it's a debug build, you should see something like this:
 
 Terminate the application that has loaded the DLL. Right click -> `Edit Assembly Attributes (C#)` and change the attributes so it looks like a debug build. Save the module. Reload all assemblies (`File` -> `Reload All Assemblies`) to make sure dnSpy uses the new image you saved (metadata tokens could be different). Then start the process and attach to it. You need to do this to every assembly you want to debug without a problem.
 
-Setting environment variable `COMPLUS_ZapDisable` to `1` can also be used to [disable loading native images](https://blogs.msdn.microsoft.com/sburke/2008/01/29/how-to-disable-optimizations-when-debugging-reference-source/).
+Setting environment variables `COMPLUS_ZapDisable` to `1` and `COMPlus_ReadyToRun` to `0` can also be used to [disable loading native images](https://blogs.msdn.microsoft.com/sburke/2008/01/29/how-to-disable-optimizations-when-debugging-reference-source/).
 
 NOTE: Make sure you edit the correct assembly. Some programs copy the assembly to a temporary location and load it and don't use the original location. To get the correct path, attach to the process with dnSpy and check the Modules window. You should see the DLLs full path.
 
