@@ -1,10 +1,10 @@
-# Download the Source Code
+# 1. Download the Source Code
 
 ```sh
 git clone --recursive https://github.com/0xd4d/dnSpy.git
 ```
 
-# Windows
+# 2. Compile it (Windows)
 
 You need
 
