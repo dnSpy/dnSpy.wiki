@@ -8,7 +8,7 @@ git clone --recursive https://github.com/0xd4d/dnSpy.git
 
 You need
 
-- The latest version and update of Visual Studio
-- .NET Core SDK 3.0 or later
+- The latest stable version and update of Visual Studio
+- The latest stable .NET Core SDK version
 
 If it fails to compile you didn't download all sub modules (see above) or you're using an old Visual Studio version. Also see [this issue](https://github.com/0xd4d/dnSpy/issues/451).
