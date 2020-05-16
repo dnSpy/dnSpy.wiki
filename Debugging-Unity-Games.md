@@ -63,6 +63,7 @@ Make a backup copy of your game. Copy the debug build `Data` directory to your g
 
 - Older Unity versions: copy `player_win.exe` and rename it to `<game-name>.exe`.
 - Newer Unity versions: Copy `WindowsPlayer.exe` + `UnityPlayer.dll`, and rename `WindowsPlayer.exe` to `<game-name>.exe`.
+- Some Unity versions also require `WinPixEventRuntime.dll` to be copied such as 2018.4-mbe
 
 To enable script (.NET) debugging, you have to create a file in the `<game-name>_Data` directory.
 
