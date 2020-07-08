@@ -37,7 +37,7 @@ You can also choose `Unity (Connect)` if the game has already started. dnSpy's `
 
 If the environment variable is missing, it will listen on port 55555.
 
-If you want to compile `mono.dll` yourself, see https://github.com/0xd4d/dnSpy-Unity-mono
+If you want to compile `mono.dll` yourself, see https://github.com/dnSpy/dnSpy-Unity-mono
 
 ## Debugging debug builds
 
